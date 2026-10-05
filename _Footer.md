@@ -1,0 +1,1 @@
+Teleport Animation is by Stalking Dragons. Code is MIT licensed; the bundled sound effects are third-party audio from Grand Teleport, included for non-commercial in-game use only. Originally a fork of Grand Teleport by Codex, with contributions by hookuru_. Not affiliated with the original authors.
