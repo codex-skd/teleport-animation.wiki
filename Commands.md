@@ -31,9 +31,17 @@ nobody else.
 
 **`/ta player_freeze` with no argument reports the status**, same as `/ta player_freeze status`.
 
-## Bare `/ta`
+## Bare `/ta` — currently broken
 
-`/ta` on its own is accepted and behaves as a status query.
+`/ta` on its own sets an internal flag whose **only effect is to close whatever screen is open**. The
+next tick calls `setScreen(null)`.
+
+It was evidently meant to open a configuration screen — the flag is named `openConfigScreen` — but
+**no configuration screen is implemented**: the mod registers no config screen at all, so nothing is
+opened in its place.
+
+**Until that is fixed, do not run bare `/ta`.** If you have a screen open, it will simply close. Use
+`/ta status` for the state instead, or edit the TOML directly.
 
 ## What the commands do and do not change
 

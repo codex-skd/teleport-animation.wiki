@@ -13,6 +13,10 @@ use the mod.
 
 It is a **client** config, because everything the mod does — camera, mixins, sounds — is client-side.
 
+There is **no in-game configuration screen**. Despite `/ta` with no arguments setting a flag named for
+one, the mod registers no config screen, and running it merely closes whatever screen is open. Edit
+the TOML. See [Commands](Commands).
+
 ## Master switches
 
 | Option | Default | Effect |
