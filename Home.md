@@ -60,3 +60,7 @@ stone or a scroll. There is nothing to set up and nothing to remember.
 - [Compatibility](Compatibility) — the mods it is tested against, and version quirks.
 - [Credits and License](Credits-and-License) — **read this one**: the code and the sounds have
   different licences.
+
+---
+
+Teleport Animation is by Stalking Dragons. Code is MIT licensed; the bundled sound effects are third-party audio from Grand Teleport, included for non-commercial in-game use only. Originally a fork of Grand Teleport by Codex, with contributions by hookuru_. Not affiliated with the original authors.
