@@ -18,6 +18,12 @@ Issues: <https://github.com/codex-skd/teleport-animation/issues>
 | 26.3 | NeoForge 26.3.0.42-beta | 1.0.0 | 2026-10-03 |
 | 1.21.1, 26.1.2, 26.2 | Fabric 0.19.5 | 1.0.0 | 2026-09-29 |
 | 26.3 | Fabric 0.19.5 | 1.0.0 | 2026-10-03 |
+| 1.21.1 | Forge 52.1.16 | 0.0.0-beta.1 | 2026-10-15 |
+| 26.1.2 | Forge 64.1.4 | 0.0.0-beta.1 | 2026-10-15 |
+| 26.2 | Forge 65.1.4 | 0.0.0-beta.1 | 2026-10-15 |
+| 26.3 | Forge 66.0.11 | 0.0.0-beta.1 | 2026-10-15 |
+
+The Forge builds are new betas, built and server-tested but not yet tested on a client.
 
 Note that the **NeoForge and Fabric lines version independently**, and not in step with each other:
 NeoForge is on 1.4.0 while Fabric is on 1.0.0. Fabric also lags by a release on 26.2. Read the table
@@ -48,7 +54,7 @@ stone or a scroll. There is nothing to set up and nothing to remember.
 
 - **Waystones** — a hard dependency. This mod hooks its teleports, so without Waystones it does
   nothing.
-- NeoForge or Fabric, depending on the branch.
+- NeoForge, Forge or Fabric, depending on the branch.
 - Java 21.
 
 ## Where to start

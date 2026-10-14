@@ -27,6 +27,7 @@ They are not in step, and **do not assume the versions track**:
 | NeoForge 26.1.2 | 1.1.0 |
 | NeoForge 26.3 | 1.0.0 |
 | Fabric (all) | **1.0.0** |
+| Forge (all) | 0.0.0-beta.1 |
 
 The Fabric line sits at 1.0.0 while NeoForge is on 1.4.0, and Fabric 26.2 lags its NeoForge
 counterpart by a release. The Fabric build is usable but is **not feature-identical** to NeoForge.
