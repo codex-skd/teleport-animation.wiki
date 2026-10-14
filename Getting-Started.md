@@ -60,9 +60,8 @@ See [Commands](Commands).
 
 In order of likelihood:
 
-1. **Not teleporting through Waystones.** The trigger is specifically a Waystone teleport. Teleporting
-   by other means — portal, command, another mod — is covered only if
-   `externalTeleportTransitionsEnabled` is on. See [Configuration](Configuration).
+1. **Not teleporting through a supported mod.** The trigger is a Waystones teleport (or a Kinetic
+   Waypoint on NeoForge 1.21.1). Vanilla `/tp`, portals and other mods do not play it.
 2. **`effectEnabled` is false**, or you ran `/ta off` earlier in the session.
 3. **The transition is playing but you cannot see it.** It is a fast camera move; if it is too
    subtle for your taste, the stage durations in the config control how long it takes. See

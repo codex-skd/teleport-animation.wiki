@@ -22,12 +22,13 @@ They are not in step, and **do not assume the versions track**:
 
 | Branch | Version |
 | --- | --- |
-| NeoForge 1.21.1, NeoForge 26.2 | **1.3.0** |
+| NeoForge 1.21.1 | **1.4.0** |
+| NeoForge 26.2 | **1.3.0** |
 | NeoForge 26.1.2 | 1.1.0 |
 | NeoForge 26.3 | 1.0.0 |
 | Fabric (all) | **1.0.0** |
 
-The Fabric line sits at 1.0.0 while NeoForge is on 1.3.0, and Fabric 26.2 lags its NeoForge
+The Fabric line sits at 1.0.0 while NeoForge is on 1.4.0, and Fabric 26.2 lags its NeoForge
 counterpart by a release. The Fabric build is usable but is **not feature-identical** to NeoForge.
 
 ## Requirements
@@ -86,8 +87,8 @@ If you are on an older build and the animation stutters, that is why.
 **No animation across dimensions by default.** `crossDimensionTravelEnabled` is off, so a dimension
 change plays nothing. Deliberate — there is no continuous space to glide through.
 
-**Only Waystone teleports by default.** Portals, commands and other teleport mods do not trigger it
-unless `externalTeleportTransitionsEnabled` is on.
+**Only Waystones (and Kinetic Waypoints) teleports.** Vanilla `/tp`, portals and other teleport mods do
+not trigger it. Kinetic Waypoints is supported on NeoForge 1.21.1 only.
 
 **The custom sounds are off by default.** Not a technical limitation — the bundled audio is
 third-party. See [Credits and License](Credits-and-License).

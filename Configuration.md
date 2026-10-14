@@ -116,8 +116,7 @@ What triggers the animation.
 | `externalTeleportTransitionsEnabled` | `true` | Play it for teleports triggered by **other mods**. |
 | `fallbackChunkFadeEnabled` | **`false`** | Use a vanilla/Sodium chunk-mask fade as a fallback for chunk rendering. |
 
-`externalTeleportTransitionsEnabled` is the broad one — it covers any mod that moves you, not just
-Waystones. Turning it off restricts the effect strictly to Waystone teleports.
+Vanilla `/tp` and portals are not animated regardless of this option.
 
 `fallbackChunkFadeEnabled` is off by default and is a fallback for when the mod's own chunk handling
 cannot cover a case; enabling it swaps in a vanilla or Sodium mask fade instead. See
