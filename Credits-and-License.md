@@ -46,7 +46,7 @@ It is not affiliated with the original authors.
 
 Integrates with, but does not modify or redistribute:
 
-- **Waystones** — the required dependency whose teleports this mod animates.
+- **Waystones** — the optional mod whose teleports this mod animates.
 - **Sodium**, **Iris**, **Bobby**, **Distant Horizons**, **Voxy** — supported through optional
   compatibility code.
 

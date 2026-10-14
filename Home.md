@@ -16,7 +16,8 @@ Issues: <https://github.com/codex-skd/teleport-animation/issues>
 | 26.2 | NeoForge 26.2.0.57 | 1.3.0 | 2026-09-28 |
 | 26.1.2 | NeoForge 26.1.2.78 | 1.1.0 | 2026-09-28 |
 | 26.3 | NeoForge 26.3.0.42-beta | 1.0.0 | 2026-10-03 |
-| 1.21.1, 26.1.2, 26.2 | Fabric 0.19.5 | 1.0.0 | 2026-09-29 |
+| 1.21.1 | Fabric 0.19.5 | 1.0.1 | 2026-10-15 |
+| 26.1.2, 26.2 | Fabric 0.19.5 | 1.0.0 | 2026-09-29 |
 | 26.3 | Fabric 0.19.5 | 1.0.0 | 2026-10-03 |
 | 1.21.1 | Forge 52.1.16 | 0.0.0-beta.1 | 2026-10-15 |
 | 26.1.2 | Forge 64.1.4 | 0.0.0-beta.1 | 2026-10-15 |
@@ -35,7 +36,7 @@ literally rather than assuming the versions track.
 | --- | --- |
 | Supported mods | **Waystones** (all builds), **Create: Kinetic Waypoints** (NeoForge 1.21.1 only) |
 | Trigger | teleporting via a supported mod; vanilla `/tp` is not animated |
-| Dependencies | Waystones required on Fabric; on NeoForge 1.21.1 either mod is enough |
+| Dependencies | all optional; on NeoForge 1.21.1 either Waystones or Kinetic Waypoints is enough |
 | Commands | 4, all under `/ta` |
 | Blocks or items added | **none** |
 

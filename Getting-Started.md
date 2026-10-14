@@ -7,14 +7,13 @@
 
 | | |
 | --- | --- |
-| **Waystones** | required on Fabric; optional on NeoForge |
+| **Waystones** | optional |
 | **Create: Kinetic Waypoints** | optional, NeoForge 1.21.1 only |
 | Loader | NeoForge, Forge or Fabric, per branch |
 | Java | 21 |
 
 **The mod only animates teleports from supported mods** — Waystones (all builds) and Create: Kinetic
-Waypoints (NeoForge 1.21.1 only). Without at least one of them there is nothing to animate; Fabric builds
-additionally declare Waystones as required.
+Waypoints (NeoForge 1.21.1 only). Without at least one of them there is nothing to animate.
 
 ## Install it
 
