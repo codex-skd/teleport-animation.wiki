@@ -1,6 +1,6 @@
 # Teleport Animation
 
-A cinematic camera transition when you teleport through Waystones.
+A cinematic camera transition when you teleport through Waystones (or Create: Kinetic Waypoints on NeoForge 1.21.1).
 
 Teleporting normally is an instant cut. This replaces the cut with a staged camera move — zoom out,
 glide, zoom in — so arriving somewhere reads as movement rather than as a teleport.
@@ -27,9 +27,9 @@ literally rather than assuming the versions track.
 
 | | |
 | --- | --- |
-| Required mods | **Waystones** |
-| Trigger | teleporting via Waystones |
-| Dependencies | **none** beyond Waystones |
+| Supported mods | **Waystones** (all builds), **Create: Kinetic Waypoints** (NeoForge 1.21.1 only) |
+| Trigger | teleporting via a supported mod; vanilla `/tp` is not animated |
+| Dependencies | Waystones required on Fabric; on NeoForge 1.21.1 either mod is enough |
 | Commands | 4, all under `/ta` |
 | Blocks or items added | **none** |
 

@@ -34,8 +34,11 @@ counterpart by a release. The Fabric build is usable but is **not feature-identi
 
 | | |
 | --- | --- |
-| **Waystones** | **required** |
+| **Waystones** | required on Fabric; optional on NeoForge (1.21.1 and 26.x) |
+| **Create: Kinetic Waypoints** | optional, **NeoForge 1.21.1 only** (0.1.0+) |
 | Other mods | optional |
+
+The animation only plays on teleports from these mods. Kinetic Waypoints is published only for NeoForge 1.21.1 and Forge 1.20.1, so no other build includes that integration.
 
 ## Client-side only
 

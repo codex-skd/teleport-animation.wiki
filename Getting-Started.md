@@ -7,16 +7,18 @@
 
 | | |
 | --- | --- |
-| **Waystones** | **required** |
+| **Waystones** | required on Fabric; optional on NeoForge |
+| **Create: Kinetic Waypoints** | optional, NeoForge 1.21.1 only |
 | Loader | NeoForge or Fabric, per branch |
 | Java | 21 |
 
-**Waystones is a hard dependency.** This mod hooks Waystone teleports, so without it there is nothing
-to animate. It is not optional and not a soft integration.
+**The mod only animates teleports from supported mods** — Waystones (all builds) and Create: Kinetic
+Waypoints (NeoForge 1.21.1 only). Without at least one of them there is nothing to animate; Fabric builds
+additionally declare Waystones as required.
 
 ## Install it
 
-Drop the JAR in `mods/` on the **client**. Make sure Waystones is installed too.
+Drop the JAR in `mods/` on the **client**. Make sure Waystones (or, on NeoForge 1.21.1, Create: Kinetic Waypoints) is installed too.
 
 This is a client-side visual effect. Installing it on a dedicated server does nothing useful — the
 camera work, the mixins and the sounds all happen on the client that performs the teleport.
