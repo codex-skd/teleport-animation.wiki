@@ -12,7 +12,7 @@ Issues: <https://github.com/codex-skd/teleport-animation/issues>
 
 | Minecraft | Loader | Version | Date |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.235+ | 1.4.0 | 2026-10-14 |
+| 1.21.1 | NeoForge 21.1.235+ | 1.4.2 | 2026-10-15 |
 | 26.2 | NeoForge 26.2.0.57 | 1.3.0 | 2026-09-28 |
 | 26.1.2 | NeoForge 26.1.2.78 | 1.1.0 | 2026-09-28 |
 | 26.3 | NeoForge 26.3.0.42-beta | 1.0.0 | 2026-10-03 |
@@ -27,7 +27,7 @@ Issues: <https://github.com/codex-skd/teleport-animation/issues>
 The Forge builds are new betas, built and server-tested but not yet tested on a client.
 
 Note that the **NeoForge and Fabric lines version independently**, and not in step with each other:
-NeoForge is on 1.4.0 while Fabric is on 1.0.0. Fabric also lags by a release on 26.2. Read the table
+NeoForge is on 1.4.2 while Fabric is on 1.0.0. Fabric also lags by a release on 26.2. Read the table
 literally rather than assuming the versions track.
 
 ## At a glance

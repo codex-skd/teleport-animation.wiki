@@ -22,7 +22,7 @@ They are not in step, and **do not assume the versions track**:
 
 | Branch | Version |
 | --- | --- |
-| NeoForge 1.21.1 | **1.4.0** |
+| NeoForge 1.21.1 | **1.4.2** |
 | NeoForge 26.2 | **1.3.0** |
 | NeoForge 26.1.2 | 1.1.0 |
 | NeoForge 26.3 | 1.0.0 |
@@ -30,7 +30,7 @@ They are not in step, and **do not assume the versions track**:
 | Fabric 26.x | **1.0.0** |
 | Forge (all) | 0.0.0-beta.1 |
 
-The Fabric line sits at 1.0.0 while NeoForge is on 1.4.0, and Fabric 26.2 lags its NeoForge
+The Fabric line sits at 1.0.0 while NeoForge is on 1.4.2, and Fabric 26.2 lags its NeoForge
 counterpart by a release. The Fabric build is usable but is **not feature-identical** to NeoForge.
 
 ## Requirements
@@ -38,7 +38,7 @@ counterpart by a release. The Fabric build is usable but is **not feature-identi
 | | |
 | --- | --- |
 | **Waystones** | optional on all builds |
-| **Create: Kinetic Waypoints** | optional, **NeoForge 1.21.1 only** (0.1.0+) |
+| **Create: Kinetic Waypoints** | optional, **NeoForge 1.21.1 only** (0.1.1 and 0.1.2 tested) |
 | Other mods | optional |
 
 The animation only plays on teleports from these mods. Kinetic Waypoints is published only for NeoForge 1.21.1 and Forge 1.20.1, so no other build includes that integration.
