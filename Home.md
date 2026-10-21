@@ -12,7 +12,7 @@ Issues: <https://github.com/codex-skd/teleport-animation/issues>
 
 | Minecraft | Loader | Version | Date |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.235+ | 1.4.2 | 2026-10-15 |
+| 1.21.1 | NeoForge 21.1.259+ | 1.4.3 | 2026-10-21 |
 | 26.2 | NeoForge 26.2.0.57 | 1.3.0 | 2026-09-28 |
 | 26.1.2 | NeoForge 26.1.2.78 | 1.1.0 | 2026-09-28 |
 | 26.3 | NeoForge 26.3.0.42-beta | 1.0.0 | 2026-10-03 |
